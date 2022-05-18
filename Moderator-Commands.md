@@ -19,7 +19,8 @@
 `!!nick <@user/id> <nickname>` - changes nickname of users.
 
 `!!purge <amount (eg - 6) | user (eg - @user) | bots | images>` - purge messages in a channel. 
-- ###### Eg - `!!purge 6`, `!!purge @ItzzNeo13`, `!!purge @bots`, `!!purge images`
+
+ ###### -> Eg - `!!purge 6`, `!!purge @ItzzNeo13`, `!!purge @bots`, `!!purge images`
 
 `!!roleicon <@role> <:emoji:>` - to set the icon of any role. (Needs Level 2 Server Boost)
 
