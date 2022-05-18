@@ -28,8 +28,11 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 ## Index -
 1] [Home](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki)
 
-2] [Info](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Information-Commands)
+2] [Information Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Information-Commands)
 
+3] [Moderator Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Moderator-Commands)
+
+4] [Settings Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Settings-Commands)
 
 #
 - [Support Server](https://discord.gg/zvynSK7Crk) | [Add Demon](https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands)
