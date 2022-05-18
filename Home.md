@@ -17,6 +17,8 @@ FAQ & Privacy Policy of the bot.
 
 For Server Count, Memory, API Latency and other commands like that use `!!stats` command as these stats are dynamic and  are continuously changing.
 
+#
+
 #### Other - 
 - Open Source - No
 - Verified - Will be soon
