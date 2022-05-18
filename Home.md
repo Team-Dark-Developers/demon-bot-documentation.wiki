@@ -1,0 +1,36 @@
+Welcome to the demon-bot-documentation wiki!
+
+### Hey There!
+
+Welcome to Demon Bot's Official Docs.
+Here you will find a complete guide to bot's commands,
+FAQ & Privacy Policy of the bot.
+
+#### Bot Info and Stats - 
+
+- Default Prefix - !!
+- Bot Developer  - [Mr.Frag Nite](https://discord.com/users/730424922639302693)
+- Platform  - Linux
+- Bot Version  - 2.1.6
+- Discord.js - 13.6.0
+- Node.js - 17.9.0
+
+For Server Count, Memory, API Latency and other commands like that use `!!stats` command as these stats are dynamic and  are continuously changing.
+
+#### Other - 
+- Open Source - No
+- Verified - Will be soon
+- Free/Paid? - Free (Premium bot might be released soon)
+- Under Maintenance - No
+
+- - - -
+
+## Index -
+
+1] [Info](Info-Wiki-URL)
+
+
+
+- [Support Server](https://discord.gg/zvynSK7Crk) | [Add Demon](https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands)
+
+- - - -
