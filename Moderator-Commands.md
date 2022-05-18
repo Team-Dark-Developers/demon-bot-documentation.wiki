@@ -1,4 +1,4 @@
-This page documents all the Moderator Commands that the bot uses
+- This page documents all the Moderator Commands that the bot uses
 
 #
 
