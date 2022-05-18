@@ -10,15 +10,16 @@ This page documents all the Moderator Commands that the bot uses
 
 `!!unmute <@user/id> [reason]` - to unmute any user in the server.
 
-`!!addrole` - gives role to someone use command to know more usages.
+`!!addrole` - gives role to someone. Use command to know more usages.
 
-`!!removerole` - takes role from someone use command to know more usages.
+`!!removerole` - takes role from someone. Use command to know more usages.
 
 `!!mmode <on|off>` - Toggle the maintenance mode.
 
 `!!nick <@user/id> <nickname>` - changes nickname of users.
 
-`!!purge <amount (eg - 6) | user (eg - @user) | bots | images>` - purge messages in a channel.
+`!!purge <amount (eg - 6) | user (eg - @user) | bots | images>` - purge messages in a channel. 
+- ###### Eg - `!!purge 6`, `!!purge @ItzzNeo13`, `!!purge @bots`, `!!purge images`
 
 `!!roleicon <@role> <:emoji:>` - to set the icon of any role. (Needs Level 2 Server Boost)
 
