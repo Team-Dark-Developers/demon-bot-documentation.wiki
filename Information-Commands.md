@@ -1,4 +1,4 @@
-##### Commands - 
+
 This Page documents about all the Information commands that the bot uses.
 
 
