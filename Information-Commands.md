@@ -1,7 +1,6 @@
 ##### Commands - 
 This Page documents about all the Information commands that the bot uses.
 
-Note - Do not include <>,() brackets while executing commands
 
 #
 
