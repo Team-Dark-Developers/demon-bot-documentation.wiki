@@ -1,0 +1,26 @@
+This page documents all the Moderator Commands that the bot uses
+
+#
+
+`!!kick <@user/id> [reason]` - to kick any user from the server.
+
+`!!ban <@user/id> [reason]` - to ban any user from the server.
+
+`!!mute <@user/id> <time> [reason]` - to mute any user in the server.
+
+`!!unmute <@user/id> [reason]` - to unmute any user in the server.
+
+`!!addrole` - gives role to someone use command to know more usages.
+
+`!!removerole` - takes role from someone use command to know more usages.
+
+`!!mmode <on|off>` - Toggle the maintenance mode.
+
+`!!nick <@user/id> <nickname>` - changes nickname of users.
+
+`!!purge <amount (eg - 6) | user (eg - @user) | bots | images>` - purge messages in a channel.
+
+`!!roleicon <@role> <:emoji:>` - to set the icon of any role. (Needs Level 2 Server Boost)
+
+`!!steal <:emoji:>` - to add any emoji from other server to yours.(User must have Nitro on their account)
+
