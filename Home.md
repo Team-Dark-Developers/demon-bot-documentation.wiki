@@ -26,8 +26,8 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 - - - -
 
 ## Index -
-
-1] [Info](Info-Wiki-URL)
+- [Index](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki)
+1] [Info](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Information-Commands)
 
 
 
