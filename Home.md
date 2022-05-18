@@ -37,6 +37,10 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 4] [Settings Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Settings-Commands)
 
 #
-- [Support Server](https://discord.gg/zvynSK7Crk) | [Add Demon](https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands)
+ <div align="center"><a href="https://discord.gg/zvynSK7Crk">Support Server</a> | <a href="https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands">Add Bot</a></div>
+
+#
+
+<div align="center"><a href="https://github.com/ItzzNeo13" alt="https://github.com/ItzzNeo13"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=CREATED%20BY&message=ItzzNeo13&color=000000"></a></div>
 
 - - - -
