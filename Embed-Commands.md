@@ -15,4 +15,3 @@ This page documents all the embed commands that the bot uses -
 
 <div align="center"><a href="https://github.com/ItzzNeo13" alt="https://github.com/ItzzNeo13"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=CREATED%20BY&message=ItzzNeo13&color=000000"></a></div>
 
-#
