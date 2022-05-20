@@ -30,11 +30,19 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 ## Index -
 1] [Home](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki)
 
-2] [Information Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Information-Commands)
+2] [Avatar](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Avatar-Commands)
 
-3] [Moderator Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Moderator-Commands)
+3] [Embed](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Embed-Commands)
 
-4] [Settings Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Settings-Commands)
+4] [Fun](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Fun-Commands)
+
+5] [Giveaway](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Giveaway-Commands)
+
+6] [Information Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Information-Commands)
+
+7] [Moderator Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Moderator-Commands)
+
+8] [Settings Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Settings-Commands)
 
 #
  <div align="center"><a href="https://discord.gg/zvynSK7Crk">Support Server</a> | <a href="https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands">Add Bot</a></div>
