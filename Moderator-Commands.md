@@ -10,6 +10,8 @@ This page documents all the Moderator Commands that the bot uses
 
 `!!unmute <@user/id> [reason]` - to unmute any user in the server.
 
+`!!timeout <@user/id> [duration (e.g- 2h)] [reason(optional)]` - Timeout a particular user with bot
+
 `!!addrole` - gives role to someone. Use command to know more usages.
 
 `!!removerole` - takes role from someone. Use command to know more usages.
