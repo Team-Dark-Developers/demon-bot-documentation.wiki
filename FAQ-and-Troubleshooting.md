@@ -26,7 +26,7 @@
 #
 
 6] Is my data with the bot safe?
-- Yes it is. Check the privacy policy [here](https://github.com/Team-Dark-Developers/demon-privacy-policy)
+- Yes it is. Check the privacy policy [here](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Privacy-Policy)
 
 -----
 
