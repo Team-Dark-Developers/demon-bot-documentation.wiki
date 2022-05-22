@@ -25,6 +25,18 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 - Free/Paid? - Free (Premium bot might be released soon)
 - Under Maintenance - No
 
+# 
+
+### Changelog - 
+
+Version - 2.7
+
+Type - Stable
+
+- Fixed bugs in commands from Giveaway category.
+- Added Timeout command
+
+
 - - - -
 
 ## Index -
