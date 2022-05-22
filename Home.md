@@ -31,6 +31,8 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 - [Home](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki)
 
+### Commands -
+
 1] [Avatar](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Avatar-Commands)
 
 2] [Embed](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Embed-Commands)
