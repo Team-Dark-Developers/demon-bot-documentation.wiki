@@ -53,7 +53,7 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 1] [FAQ & Troubleshooting](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/FAQ-and-Troubleshooting)
 
-2] [Privacy Policy]()
+2] [Privacy Policy](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Privacy-Policy)
 
 #
  <div align="center"><a href="https://discord.gg/zvynSK7Crk">Support Server</a> | <a href="https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands">Add Bot</a></div>
