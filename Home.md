@@ -29,12 +29,14 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 ### Changelog - 
 
-Version - 2.7
+Version - 2.6
 
 Type - Stable
 
 - Fixed bugs in commands from Giveaway category.
-- Added Timeout command
+- Added timeout & removetimeout command
+
+Coming soon - Welcome, Ticket & Voicemod
 
 
 - - - -
