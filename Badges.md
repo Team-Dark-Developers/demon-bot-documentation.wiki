@@ -59,3 +59,7 @@ You can check your badges by using the `!!badges` command.
 <u>Special</u> - For special ones
 
 <u>VIP</u> - Reputed Community Owners, Bot developer of well-known bots, Discord's staff members
+
+- - - -
+
+<div align="center"><a href="https://github.com/ItzzNeo13" alt="https://github.com/ItzzNeo13"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=CREATED%20BY&message=ItzzNeo13&color=000000"></a></div>
