@@ -10,6 +10,14 @@ You can check your badges by using the `!!badges` command.
 
 #
 
+<details>
+<summary>Badges Preview</summary>
+<img src="https://user-images.githubusercontent.com/88544216/170241864-0a452acd-9544-43f5-bf61-9c5cfe8a1373.png" alt="Mr.FragNite_Preview">
+<img src="https://user-images.githubusercontent.com/88544216/170243209-9dbbbf41-a8c5-4f89-b556-5c557aba079f.png" alt="ItzzNeo13_Preview">
+</details>
+
+#
+
 ### Badges list: Names and how to get them - 
 
 
