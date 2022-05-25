@@ -4,7 +4,9 @@ Badges are cool, aren't they? We have added badges to our bot so that you can sh
 
 You can check your badges by using the `!!badges` command.
 
-###### Note: We might add/remove some badges if we are deemed to do so. If you think that you are eligible for a badge (after meeting requirements) but don't have it, feel free to apply for it [here](https://discord.gg/kZ75rjrGtn)
+###### Note: 
+- We might add/remove some badges if we are deemed to do so without any prior notice.
+-  If you think that you are eligible for a badge (after meeting requirements) but don't have it, feel free to apply for it [here](https://discord.gg/kZ75rjrGtn)
 
 #
 
