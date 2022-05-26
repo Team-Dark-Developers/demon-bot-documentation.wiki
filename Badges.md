@@ -35,6 +35,8 @@ You can check your badges by using the `!!badges` command.
 <u>Admin</u> |
 <u>Moderator</u> - Admin / Moderator on our support server
 
+<u>Staff</u> - Bot staff members
+
 #
 
 ### Difficult/Impossible to get - 
