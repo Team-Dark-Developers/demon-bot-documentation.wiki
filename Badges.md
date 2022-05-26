@@ -6,7 +6,7 @@ You can check your badges by using the `!!badges` command.
 
 ###### Note: 
 - We might add/remove some badges if we are deemed to do so without any prior notice.
--  If you think that you are eligible for a badge (after meeting requirements) but don't have it, feel free to apply for it [here](https://discord.gg/kZ75rjrGtn)
+-  If you think that you are eligible for a badge (after meeting requirements) but don't have it, feel free to apply for it [here](https://discord.gg/kZ75rjrGtn) (Join support server and navigate to #apply-for-demon-badges channel to apply for it)
 - Badges are stored globally, it means that they can be accessed from any server where Demon is added
 
 #
