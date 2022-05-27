@@ -29,14 +29,19 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 ### Changelog - 
 
-Version - 2.6
+<u>Version</u> - 2.6
 
-Type - Stable
+<u>Type</u> - Stable
 
-- Fixed bugs in commands from Giveaway category.
-- Added timeout & removetimeout command
+#### Changes - 
 
-Coming soon - Welcome, Ticket & Voicemod
+- removed `timeout`, `removetimeout` commands and merged them with `mute`, `unmute` command.
+
+- added `anime <anime name>`, `truth`, `dare` commands.
+
+#### Coming soon - 
+
+Welcome, Ticket & VoiceMod Commands
 
 
 - - - -
