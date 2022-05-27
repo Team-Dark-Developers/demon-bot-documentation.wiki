@@ -52,13 +52,13 @@ Welcome, Ticket & VoiceMod Commands
 
 ### Commands -
 
-1] [Avatar](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Avatar-Commands)
+1] [Avatar Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Avatar-Commands)
 
-2] [Embed](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Embed-Commands)
+2] [Embed Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Embed-Commands)
 
-3] [Fun](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Fun-Commands)
+3] [Fun Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Fun-Commands)
 
-4] [Giveaway](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Giveaway-Commands)
+4] [Giveaway Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Giveaway-Commands)
 
 5] [Information Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Information-Commands)
 
