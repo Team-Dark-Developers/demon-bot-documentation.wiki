@@ -35,9 +35,7 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 #### Changes - 
 
-- removed `timeout`, `removetimeout` commands and merged them with `mute`, `unmute` command.
-
-- added `anime <anime name>`, `truth`, `dare` commands.
+- Temporally removed the panel for slow mode command, because the bot was having downtime. Will be added back in V3!
 
 #### Coming soon - 
 
