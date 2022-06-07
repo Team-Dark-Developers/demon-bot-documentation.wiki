@@ -41,7 +41,7 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 #### Coming soon - 
 
-Ticket, VoiceMod Commands & Official Bot Website
+- Ticket, VoiceMod Commands & Official Bot Website
 
 
 - - - -
@@ -65,6 +65,8 @@ Ticket, VoiceMod Commands & Official Bot Website
 6] [Moderator Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Moderator-Commands)
 
 7] [Settings Command](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Settings-Commands)
+
+8] [Welcome & Leave](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Welcome-and-Leave)
 
 #
 
