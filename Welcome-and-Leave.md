@@ -1,5 +1,7 @@
 This page documents the Welcome and Leave command used by the bot.
 
+### Main Commands - 
+
 `!!helpwel` - to get detailed info about embed welcomer.
 
 `!!nhelpwelcome | nhelpwel` - to get detailed info about Nonembed welcomer.
@@ -15,6 +17,15 @@ This page documents the Welcome and Leave command used by the bot.
 `!!npreview` - to get the preview of Nonembeded welcomer.
 
 `!!gleavepreview` - to get the preview of embeded leave message.
+
+
+<code>!!set <welcome | nwelcome | leave></code> - run helpwelcome | nhelpwelcome | helpleave for more info.
+
+<code>!!reset <welcome | nwelcome | leave></code> - run helpwelcome | nhelpwelcome | helpleave for more info.
+
+<code>!!preview</code> - to get the preview of embeded welcomer.
+
+<code>!!npreview</code> - to get the preview of Nonembeded welcomer.
 
 <details>
 <summary>
@@ -91,7 +102,40 @@ This page documents the Welcome and Leave command used by the bot.
 use {member} in your description for mentioning the new member
 </details>
 
-All commands will be documented soon. Stay tuned
+<details>
+<summary>
+
+### Leave Logging Guide -
+
+</summary>
+
+<img src="https://user-images.githubusercontent.com/88544216/172425573-6f99c358-a2d7-4ed1-9de7-9db6609a64d5.png" alt="Leave_Guide">
+
+<code>!!lexample</code> to see how the leave embed looks like.
+
+<code>!!set leave channel <#channel></code> - to set leave channel.
+
+<code>!!set leave colour <hex code></code> - to set leave embed colour.
+
+<code>!!set leave msg <msg></code> - to set leave embed.
+
+<code>!!reset leave msg</code> - <b>TOTALLY</b> to reset welcome message.
+
+<code>!!reset leave channel</code> - to disable leave embed.
+
+### Miscellaneous Toggles -
+
+{member} - mention member in message.
+
+{server} - to put your server name in msg.
+
+{created} - to put the date when member account was created.
+
+{tag} - to put member user tag in msg.
+
+{usercount} - to put member count of your guild in server.
+
+</details>
 
 - - - -
 
