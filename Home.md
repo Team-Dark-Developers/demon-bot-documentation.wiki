@@ -29,17 +29,19 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 ### Changelog - 
 
-<u>Version</u> - 2.6
+<u>Version</u> - 2.8
 
 <u>Type</u> - Stable
 
 #### Changes - 
 
-- Temporally removed the panel for slow mode command, because the bot was having downtime. Will be added back in V3!
+- Added Welcome System
+
+- Added Leave System
 
 #### Coming soon - 
 
-Welcome, Ticket & VoiceMod Commands
+Ticket, VoiceMod Commands & Official Bot Website
 
 
 - - - -
