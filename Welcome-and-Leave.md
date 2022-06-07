@@ -19,7 +19,7 @@ This page documents the Welcome and Leave command used by the bot.
 <details>
 <summary>
 
-### Welcome Guide - 
+### Embed Welcome Guide - 
 </summary>
 <img src="https://user-images.githubusercontent.com/88544216/172396419-71f8020f-64f5-4864-8c5f-452943462369.png" alt="Welcome_Guide">
 
@@ -68,4 +68,25 @@ This page documents the Welcome and Leave command used by the bot.
 
 <br>
 
+</details>
+
+<details>
+<summary>
+
+### Non-Embed Welcome Guide -
+
+</summary>
+
+<code>!!nwelcomeexample or !!nwelexample</code> - to see how message looks like.
+
+<code>!!set nwelcome channel <#channel> </code> - to set welcome channel.
+
+<code>!!set nwelcome msg <msg></code> - to set welcome message. 
+
+<code>!!reset nwelcome msg</code> - <b>TOTALLY</b> reset welcome message.
+
+<code>!!reset nwelcome #channel</code> - To disable welcome message.
+
+<h4><u>Miscellaneous toggles - </u></h4> 
+use {member} in your description for mentioning the new member
 </details>
