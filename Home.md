@@ -11,8 +11,8 @@ FAQ & Privacy Policy of the bot.
 - Default Prefix - !!
 - Bot Developer  - [Mr.Frag Nite](https://discord.com/users/730424922639302693)
 - Platform  - Linux
-- Bot Version  - 2.1.6
-- Discord.js - 13.6.0
+- Bot Version  - 2.8.0
+- Discord.js - 13.7.0
 - Node.js - 17.9.0
 
 For Server Count, Memory, API Latency and other commands like that use `!!stats` command as these stats are dynamic and  are continuously changing.
