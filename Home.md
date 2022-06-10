@@ -15,7 +15,10 @@ FAQ & Privacy Policy of the bot.
 - Discord.js - 13.7.0
 - Node.js - 17.9.0
 
+
 For Server Count, Memory, API Latency and other commands like that use `!!stats` command as these stats are dynamic and  are continuously changing.
+
+Visit bot website [here](https://www.demon-bot.tk/#)
 
 #
 
@@ -29,19 +32,17 @@ For Server Count, Memory, API Latency and other commands like that use `!!stats`
 
 ### Changelog - 
 
-<u>Version</u> - 2.8
+<u>Version</u> - 3.0
 
 <u>Type</u> - Stable
 
 #### Changes - 
 
-- Added Welcome System
-
-- Added Leave System
+- Added chatbot to our bot
 
 #### Coming soon - 
 
-- Ticket, VoiceMod Commands & Official Bot Website
+- Ticket, VoiceMod Commands
 
 
 - - - -
