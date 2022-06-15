@@ -69,6 +69,8 @@ Visit bot website [here](https://www.demon-bot.tk/#)
 
 8] [Welcome & Leave](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Welcome-and-Leave)
 
+9] [Chatbot setup](https://github.com/Team-Dark-Developers/demon-bot-documentation/wiki/Chatbot)
+
 #
 
 ### Other - 
