@@ -11,11 +11,11 @@ Using Demon Bot against Discord's Terms of Services or any other illegal activit
 
 ### Availability - 
 Demon Bot is provided as-is. There is no guarantee that it will keep running forever, and its purpose or availability may change with time.
-• User related data (including server IDs, Custom prefixes, Badge commands, etc.) may get deleted at any time. 
-• User related data is non-transferable between discord accounts.
-• Features may change or get revoked at times due to reasons we cannot disclose.
-• Some features of Demon Bot may get revoked, for all or some user, any time if necessary.
+- User related data (including server IDs, Custom prefixes, Badge commands, etc.) may get deleted at any time. 
+- User related data is non-transferable between discord accounts.
+- Features may change or get revoked at times due to reasons we cannot disclose.
+- Some features of Demon Bot may get revoked, for all or some user, any time if necessary.
 
-Last Updated on: `15th June 2022`
+**Last Updated on:** `15th June 2022`
 
 <div align="center"><a href="https://github.com/ItzzNeo13" alt="https://github.com/ItzzNeo13"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=CREATED%20BY&message=ItzzNeo13&color=000000"></a></div>
