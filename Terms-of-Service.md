@@ -5,7 +5,7 @@
 By inviting Demon Bot to your discord server, you have agreed to have read and accepted all of our Terms & Conditions. Keep in mind that you are also responsible for informing and explaining about these terms to all the members of your discord server. In a case that you do not agree to any of these , you will be prohibited from using or adding Demon Bot or receive any support.
 
 ### Disclaimer -
-Using Demon Bot against Discord's Terms of Services or any other illegal activity is strictly prohibited and doing so will result in you & your server getting banned from using Demon Bot. We are doing our best to prevent these activities. As we try to provide the best user experience, if you find any community using Demon Bot against Discord's Terms of Services or for an illegal activity, please report them in our [Support server](https://discord.gg/zvynSK7Crk). 
+Using Demon Bot against Discord's Terms of Services or any other illegal activity is strictly prohibited and doing so will result in you & your server getting banned from using Demon Bot. We are doing our best to prevent these activities. As we try to provide the best user experience, if you find any community using Demon Bot against Discord's Terms of Services or for an illegal activity, please report them in our [Support server](https://discord.gg/5MredjDjed). 
 
 #
 
