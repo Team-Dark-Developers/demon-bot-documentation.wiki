@@ -86,7 +86,7 @@ Visit bot website [here](https://www.demon-bot.tk/#)
 
 
 #
-<div align="center"><a href="https://discord.gg/zvynSK7Crk">Support Server</a> | <a href="https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands">Add Bot</a> | <a href="https://www.demon-bot.tk/">Website</a></div>
+<div align="center"><a href="https://discord.gg/5MredjDjed">Support Server</a> | <a href="https://discord.com/oauth2/authorize?client_id=836880109478608897&permissions=2146958591&scope=bot%20applications.commands">Add Bot</a> | <a href="https://www.demon-bot.tk/">Website</a></div>
 
 #
 
