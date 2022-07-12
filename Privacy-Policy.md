@@ -71,7 +71,7 @@ This can be done by removing the bot from the server. (More info will be added s
 #### I'm questioning why do you need all this data, and this Privacy Policy doesn't answer my question. What should I do?
 
 #### You can reach us by the following things:
-- Join our [Support Server](https://discord.gg/zvynSK7Crk) on discord
+- Join our [Support Server](https://discord.gg/5MredjDjed) on discord
 - Contact me on discord [Mr. Frag Nite#7717](https://discord.com/users/730424922639302693)
 
 #
